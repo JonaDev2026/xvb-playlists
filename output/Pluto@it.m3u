@@ -1,5 +1,5 @@
 #EXTM3U
-# XVB-UPDATED: 2026-12-10T14:09:06Z
+# XVB-UPDATED: 2026-12-11T09:09:24Z
 #EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/60940a07d88ba90007b9cb71/colorLogoPNG.png" tvg-chno="5510" group-title="Intrattenimento" tvg-id="16AnnieIncinta.de@IT",16 Anni e Incinta
 https://jmp2.uk/plu-60940a07d88ba90007b9cb71.m3u8
 #EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/64ec5c6644fe100009d114ae/colorLogoPNG.png" tvg-chno="5420" group-title="Intrattenimento" tvg-id="",Affare Fatto
@@ -172,7 +172,7 @@ https://jmp2.uk/plu-634926e4b51d2d00077819a2.m3u8
 https://jmp2.uk/plu-63eb57d6c111bc0008fe2658.m3u8
 #EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/6245d3792792150007e20634/colorLogoPNG.png" tvg-chno="5125" group-title="Intrattenimento" tvg-id="",Settimo Cielo
 https://jmp2.uk/plu-6245d3792792150007e20634.m3u8
-#EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/62bc1f502b70e3000706298e/colorLogoPNG.png" tvg-chno="5610" group-title="Intrattenimento" tvg-id="",South Park
+#EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/62bc1f502b70e3000706298e/colorLogoPNG_1796974898979.png" tvg-chno="5610" group-title="Intrattenimento" tvg-id="",South Park
 https://jmp2.uk/plu-62bc1f502b70e3000706298e.m3u8
 #EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/69b1489b5828e7c242d83064/colorLogoPNG_1775118441487.png" tvg-chno="5835" group-title="Intrattenimento" tvg-id="SpaceLivepoweredbysen.uk@SD",Space Live (720p)
 https://jmp2.uk/plu-69b1489b5828e7c242d83064.m3u8
